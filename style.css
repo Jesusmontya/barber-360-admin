@@ -1,0 +1,106 @@
+/* VARIABLES GLOBALES */
+:root {
+    --barber-dark: #1a1a1a;
+    --barber-gold: #c5a059;
+    --bg-light: #f4f7f6;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', 'Inter', sans-serif;
+}
+
+/* ESTILOS DEL LOGIN */
+.body-login {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.card-login {
+    border: none;
+    border-radius: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+.login-header {
+    background-color: var(--barber-dark);
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+
+.btn-login {
+    background-color: var(--barber-dark);
+    color: white;
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: var(--barber-gold);
+    color: black;
+}
+
+/* ESTILOS GENERALES (INDEX Y CAJA) */
+.nav-barber {
+    background-color: var(--barber-dark);
+    color: white;
+    padding: 1rem;
+}
+
+.card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card-stats {
+    transition: 0.3s;
+}
+
+.card-stats:hover {
+    transform: translateY(-5px);
+}
+
+.btn-primary {
+    background-color: var(--barber-dark);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+}
+
+.progress {
+    background-color: #e9ecef;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background-color: var(--barber-dark);
+}
+
+.gold-text {
+    color: var(--barber-gold);
+}
+
+.table-caja {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.btn-action {
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+
