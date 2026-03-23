@@ -25,6 +25,7 @@ Este proyecto fue desarrollado como parte de mis prácticas de desarrollo web en
 * **Iconografía:** Bootstrap Icons.
 
 ---
+LINK:https://jesusmontya.github.io/barber-360-admin/
 
 ## 📂 Estructura del Proyecto
 
